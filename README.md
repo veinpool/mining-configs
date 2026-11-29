@@ -1,6 +1,6 @@
 # VEIN Pool — mining configs
 
-Ready-to-use stratum settings for all **51 coins** on **[VEIN Pool](https://veinpool.fr/en)** (EU, France): GPU, CPU and ASIC.
+Ready-to-use stratum settings for all **52 coins** on **[VEIN Pool](https://veinpool.fr/en)** (EU, France): GPU, CPU and ASIC.
 Your wallet address is your login — no account, no KYC. Add `.rigname` after the address to name each machine.
 
 🇬🇧 [veinpool.fr/en](https://veinpool.fr/en) · 🇫🇷 [veinpool.fr](https://veinpool.fr)
@@ -102,6 +102,7 @@ High-difficulty ports for big farms and rented hashrate (NiceHash, MiningRigRent
 | GSP Coin (GSPC) | `3733` Squad | [gspc](https://veinpool.fr/en/coin/gspc) |
 | Zero (ZER) | `3693` Squad | [zer](https://veinpool.fr/en/coin/zer) |
 | Garlicoin (GRLC) | `3853` Squad | [grlc](https://veinpool.fr/en/coin/grlc) |
+| **RCPU (RCPU)** 🆕 | RandomX (RCPU) | CPU | `3940` · `3941` (servers) | `3942` | [rcpu](https://veinpool.fr/en/coin/rcpu) |
 
 ## Examples
 
