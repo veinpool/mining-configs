@@ -29,8 +29,9 @@ Your wallet address is your login — no account, no KYC. Add `.rigname` after t
 | Tari (XTM) | RandomXT | CPU | `3070` | `3072` | [xtm](https://veinpool.fr/en/coin/xtm) |
 | **Vexta (VTX)** 🆕 | SHA-256 | ASIC | `3830` (PPLNS) | `3831` Bitaxe · `3832` ASIC (SOLO, 1 % fee) | [vtx](https://veinpool.fr/en/coin/vtx) |
 | **Opacra (OPCA)** 🆕 | RandomOPCA (rx/opca) | CPU | — | `3772` (direct, 1 % fee) | [opca](https://veinpool.fr/en/coin/opca) |
-| **Quantum Bitcoin (QBTC)** 🆕 | SHA-256 (QBTC header) | GPU (CUDA / OpenCL) + CPU | — | `3480` (direct, 1 % fee) | [qbtc](https://veinpool.fr/en/coin/qbtc) |
+| **Quantum Bitcoin (QBTC)** 🆕 | SHA-256 (QBTC header) | GPU (CUDA / OpenCL) + CPU | `3481` (min pay 1 QBTC) | `3480` (direct, 1 % fee) | [qbtc](https://veinpool.fr/en/coin/qbtc) |
 | **Neural Engine Byte (NEB)** 🆕 | NebHash v2 | GPU (NVIDIA) | `3970` | `3972` | [neb](https://veinpool.fr/en/coin/neb) |
+| **Nember (NEMB)** 🆕 | EmberPow | GPU (NVIDIA CUDA) | `3541` | `3540` (direct, 1 % fee) | [nemb](https://veinpool.fr/en/coin/nemb) |
 | **Ryo (RYO)** 🆕 | CryptoNight-GPU | GPU (+ CPU) | `3920` | `3922` | [ryo](https://veinpool.fr/en/coin/ryo) |
 | **Tari C29 (XTM)** | Cuckaroo29 | GPU | `3650` | `3652` | [xtmc](https://veinpool.fr/en/coin/xtmc) |
 | Xelis (XEL) | XelisHash v3 | CPU | `3120` | `3122` | [xel](https://veinpool.fr/en/coin/xel) |
@@ -127,6 +128,9 @@ cgminer --scrypt -o stratum+tcp://veinpool.fr:3622 -u YOUR_LTC_ADDRESS.rig1 -p x
 # Dogecoin SOLO — Scrypt ASIC; DOGE only, no merged LTC; 10,000 DOGE per block, 1 block a minute
 #   mini Scrypt 3630 · ASIC 3632   Worker YOUR_DOGE_ADDRESS.rig1  Password x   (L9 16 GH/s: ~1 block every 4 months on average)
 cgminer --scrypt -o stratum+tcp://veinpool.fr:3632 -u YOUR_DOGE_ADDRESS.rig1 -p x
+
+# Nember (EmberPow, NVIDIA) - nember-miner, 0 % dev fee. PPLNS 3541, SOLO direct 3540
+nember-miner -U -P stratum+tcp://YOUR_NEMB_ADDRESS.rig1@veinpool.fr:3541
 
 # Epic Cash — GPU (ProgPow) AND CPU (RandomX) on the same pool, same address: run both, two worker names
 SRBMiner-MULTI --algorithm progpow_epic --disable-cpu --pool veinpool.fr:3150 --wallet YOUR_EPICBOX_ADDRESS.gpu1
