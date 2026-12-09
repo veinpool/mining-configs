@@ -110,6 +110,13 @@ High-difficulty ports for big farms and rented hashrate (NiceHash, MiningRigRent
 ```bash
 # Pearl (PRL) — PearlHash, NVIDIA / AMD. PPLNS 0.5 % fee (3740), SOLO 1 % fee (3742)
 SRBMiner-MULTI --algorithm pearlhash --disable-cpu --pool veinpool.fr:3740 --wallet YOUR_PRL1P_ADDRESS.rig1 --password x
+# Open-source MIT NVIDIA CUDA 12 alternative (0.88 % auditable fee, Linux x86_64): https://github.com/dot88hash/pearl-ampere-miner
+pearl88 --pool veinpool.fr:3740 --dialect luckypool --wallet YOUR_PRL1P_ADDRESS --worker rig1 --fee-audit
+
+# Quantus (QTC) — QPoW (Poseidon2), PPLNS (3040), SOLO (3042)
+SRBMiner-MULTI --algorithm quantus --disable-cpu --pool veinpool.fr:3040 --wallet YOUR_QTC_ADDRESS.rig1 --password x
+# Open-source MIT NVIDIA CUDA 12 alternative (0.88 % auditable fee, Linux x86_64): https://github.com/dot88hash/qtc88-miner
+qtc88 --pool veinpool.fr:3040 --wallet YOUR_QTC_ADDRESS --worker rig1 --fee-audit
 
 # Bitcoin SOLO lottery — NerdMiner / Bitaxe / ASIC: type these in the device's web page (no software)
 #   NerdMiner (ESP32):      pool veinpool.fr  port 3600  BTC address = YOUR_BTC_ADDRESS
