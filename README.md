@@ -61,6 +61,8 @@ Your wallet address is your login — no account, no KYC. Add `.rigname` after t
 | **Litecoin (LTC)** 🆕 | Scrypt | **Scrypt ASIC** | — | `3620` mini Scrypt · `3622` ASIC (SOLO, 1 %, LTC only, TLS 13620 / 13622) | [ltc](https://veinpool.fr/en/coin/ltc) |
 | **Dogecoin (DOGE)** 🆕 | Scrypt | **Scrypt ASIC** | — | `3630` mini Scrypt · `3632` ASIC (SOLO, 1 %, DOGE only) | [doge](https://veinpool.fr/en/coin/doge) |
 | **Luckycoin (LKY)** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4200` · `4201` (ASIC) | `4202` · `4203` (ASIC) (1 %, LKY only, TLS 14200–14203) | [lky](https://veinpool.fr/en/coin/lky) |
+| **Pepecoin (PEP)** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4210` · `4211` (ASIC) | `4212` · `4213` (ASIC) (1 %, PEP only, TLS 14210–14213) | [pep](https://veinpool.fr/en/coin/pep) |
+| **Dingocoin (DINGO)** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4220` · `4221` (ASIC) | `4222` · `4223` (ASIC) (1 %, DINGO only, TLS 14220–14223) | [dingo](https://veinpool.fr/en/coin/dingo) |
 | **Rincoin (RIN)** 🆕 | RinHash (BLAKE3 + Argon2d + SHA3) | CPU | `3930` · `3931` (servers) | `3932` | [rin](https://veinpool.fr/en/coin/rin) |
 | **FortuneBlock (FBX)** 🆕 | Mike | CPU | `3660` · `3661` (servers) | `3662` | [fbx](https://veinpool.fr/en/coin/fbx) |
 | **GSP Coin (GSPC)** 🆕 | GhostRider | CPU | `3730` · `3731` (servers) | `3732` | [gspc](https://veinpool.fr/en/coin/gspc) |
