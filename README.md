@@ -62,7 +62,6 @@ Your wallet address is your login — no account, no KYC. Add `.rigname` after t
 | **Bitcoin Cash (BCH)** 🆕 | SHA-256 | **ASIC · Bitaxe · NerdMiner** | — | `3610` NerdMiner · `3611` Bitaxe · `3612` ASIC (SOLO, 1 %, TLS 13610–13612) | [bch](https://veinpool.fr/en/coin/bch) |
 | **Litecoin (LTC)** 🆕 | Scrypt | **Scrypt ASIC** | — | `3620` mini Scrypt · `3622` ASIC (SOLO, 1 %, LTC only, TLS 13620 / 13622) | [ltc](https://veinpool.fr/en/coin/ltc) |
 | **Dogecoin (DOGE)** 🆕 | Scrypt | **Scrypt ASIC** | — | `3630` mini Scrypt · `3632` ASIC (SOLO, 1 %, DOGE only) | [doge](https://veinpool.fr/en/coin/doge) |
-| Bellscoin (BELLS) | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4280` · `4281` (ASIC) | `4282` · `4283` (ASIC) (1 %, BELLS only, TLS 14280–14283) | [bells](https://veinpool.fr/en/coin/bells) |
 | **Luckycoin (LKY)** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4200` · `4201` (ASIC) | `4202` · `4203` (ASIC) (1 %, LKY only, TLS 14200–14203) | [lky](https://veinpool.fr/en/coin/lky) |
 | **Pepecoin (PEP)** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4210` · `4211` (ASIC) | `4212` · `4213` (ASIC) (1 %, PEP only, TLS 14210–14213) | [pep](https://veinpool.fr/en/coin/pep) |
 | **Dingocoin (DINGO)** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4220` · `4221` (ASIC) | `4222` · `4223` (ASIC) (1 %, DINGO only, TLS 14220–14223) | [dingo](https://veinpool.fr/en/coin/dingo) |
@@ -141,10 +140,6 @@ cgminer --scrypt -o stratum+tcp://veinpool.fr:3632 -u YOUR_DOGE_ADDRESS.rig1 -p 
 # Luckycoin — Scrypt ASIC; LKY only, no merged LTC / DOGE; 1.375 LKY per block, 1 block a minute
 #   PPLNS 4200 small rigs · 4201 ASIC   SOLO 4202 · 4203 ASIC   Worker YOUR_LKY_ADDRESS.rig1  Password x
 cgminer --scrypt -o stratum+tcp://veinpool.fr:4201 -u YOUR_LKY_ADDRESS.rig1 -p x
-
-# Bellscoin — Scrypt ASIC; BELLS only, no merged LTC / DOGE; 2 BELLS per block, 1 block a minute
-#   PPLNS 4280 small rigs · 4281 ASIC   SOLO 4282 · 4283 ASIC   Worker YOUR_BELLS_ADDRESS.rig1  Password x
-cgminer --scrypt -o stratum+tcp://veinpool.fr:4281 -u YOUR_BELLS_ADDRESS.rig1 -p x
 
 # Neural Engine Byte (NEB) - network upgrade at block 30420 (Dec 9, ~15:00 UTC): use suprminer 1.9.80 (fork-ready)
 #   https://github.com/ocminer/suprminer/releases/tag/v1.9.80 · FreeForGem 1.0.14 has no fork-ready release yet
