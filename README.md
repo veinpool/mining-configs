@@ -68,6 +68,7 @@ Your wallet address is your login — no account, no KYC. Add `.rigname` after t
 | **Rincoin (RIN)** 🆕 | RinHash (BLAKE3 + Argon2d + SHA3) | CPU | `3930` · `3931` (servers) | `3932` | [rin](https://veinpool.fr/en/coin/rin) |
 | **FortuneBlock (FBX)** 🆕 | Mike | CPU | `3660` · `3661` (servers) | `3662` | [fbx](https://veinpool.fr/en/coin/fbx) |
 | FewBit (FBIT) | GhostRider | CPU | `4250` · `4251` (servers) | `4252` · `4253` | [fbit](https://veinpool.fr/en/coin/fbit) |
+| **Gemlink (GLINK)** 🆕 | Equihash 144,5 (`sngemPoW`) | GPU | `4230` · `4231` (big rigs) | `4232` · `4233` | [glink](https://veinpool.fr/en/coin/glink) |
 | **DigiByte (DGB) Scrypt** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4290` · `4291` (ASIC) | `4292` · `4293` (ASIC) (1 %, TLS 14290–14293) | [dgb](https://veinpool.fr/en/coin/dgb) |
 | **DigiByte (DGB) SHA-256** 🆕 | SHA-256 | **Bitaxe** + SHA-256 ASIC | `4300` · `4301` (ASIC) | `4302` · `4303` (ASIC) (1 %, TLS 14300–14303) | [dgbsha](https://veinpool.fr/en/coin/dgbsha) |
 | **GSP Coin (GSPC)** 🆕 | GhostRider | CPU | `3730` · `3731` (servers) | `3732` | [gspc](https://veinpool.fr/en/coin/gspc) |
@@ -214,6 +215,10 @@ xmrig -a gr -o veinpool.fr:4250 -u YOUR_FBIT_ADDRESS.rig1 -p x
 #   SHA-256 : PPLNS 4300 Bitaxe/small · 4301 ASIC  SOLO 4302 · 4303 ASIC   Worker YOUR_DGB_ADDRESS.rig1  Password x
 cgminer --scrypt -o stratum+tcp://veinpool.fr:4291 -u YOUR_DGB_ADDRESS.rig1 -p x
 # Bitaxe (AxeOS): Stratum URL veinpool.fr, Port 4302 (SOLO) or 4300 (PPLNS), User YOUR_DGB_ADDRESS.bitaxe, Password x
+
+# Gemlink (Equihash 144,5, personalization "sngemPoW") - tiny network, one block a minute
+miniZ --par=144,5 --pers=sngemPoW --url YOUR_GLINK_ADDRESS.rig1@veinpool.fr:4230
+lolMiner --algo EQUI144_5 --pers sngemPoW --pool veinpool.fr:4230 --user YOUR_GLINK_ADDRESS.rig1
 
 # BitcoinZ (Equihash 144,5, personalization "BitcoinZ")
 miniZ --par=144,5 --pers=BitcoinZ --url YOUR_BTCZ_ADDRESS.rig1@veinpool.fr:4270
