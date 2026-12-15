@@ -67,6 +67,7 @@ Your wallet address is your login — no account, no KYC. Add `.rigname` after t
 | **Dingocoin (DINGO)** 🆕 | Scrypt | **Scrypt ASIC** + small Scrypt rigs | `4220` · `4221` (ASIC) | `4222` · `4223` (ASIC) (1 %, DINGO only, TLS 14220–14223) | [dingo](https://veinpool.fr/en/coin/dingo) |
 | **Rincoin (RIN)** 🆕 | RinHash (BLAKE3 + Argon2d + SHA3) | CPU | `3930` · `3931` (servers) | `3932` | [rin](https://veinpool.fr/en/coin/rin) |
 | **FortuneBlock (FBX)** 🆕 | Mike | CPU | `3660` · `3661` (servers) | `3662` | [fbx](https://veinpool.fr/en/coin/fbx) |
+| FewBit (FBIT) | GhostRider | CPU | `4250` · `4251` (servers) | `4252` · `4253` | [fbit](https://veinpool.fr/en/coin/fbit) |
 | **GSP Coin (GSPC)** 🆕 | GhostRider | CPU | `3730` · `3731` (servers) | `3732` | [gspc](https://veinpool.fr/en/coin/gspc) |
 | **GoByte (GBX)** 🆕 | NeoScrypt | GPU | `3890` · `3891` (farms) | `3892` | [gbx](https://veinpool.fr/en/coin/gbx) |
 | **Zero (ZER)** 🆕 | Equihash 192,7 | GPU | `3690` · `3691` (farms) | `3692` | [zer](https://veinpool.fr/en/coin/zer) |
@@ -201,6 +202,10 @@ SRBMiner-MULTI --algorithm randomscash --disable-gpu --pool veinpool.fr:3520 --w
 
 # Yerbas (Ghostrider)
 SRBMiner-MULTI --algorithm ghostrider --disable-gpu --pool veinpool.fr:3390 --wallet YOUR_YERB_ADDRESS.rig1
+
+# FewBit (GhostRider)
+SRBMiner-MULTI --algorithm ghostrider --disable-gpu --pool veinpool.fr:4250 --wallet YOUR_FBIT_ADDRESS.rig1
+xmrig -a gr -o veinpool.fr:4250 -u YOUR_FBIT_ADDRESS.rig1 -p x
 
 # BitcoinZ (Equihash 144,5, personalization "BitcoinZ")
 miniZ --par=144,5 --pers=BitcoinZ --url YOUR_BTCZ_ADDRESS.rig1@veinpool.fr:4270
