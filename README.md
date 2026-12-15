@@ -25,6 +25,7 @@ Your wallet address is your login — no account, no KYC. Add `.rigname` after t
 | Kerrigan (KRGN) | Equihash 192,7 | GPU | `3280` | `3282` | [krgneq](https://veinpool.fr/en/coin/krgneq) |
 | **Epic Cash (EPIC)** 🆕 CPU too | ProgPow + RandomX | GPU + CPU | `3150` (GPU `progpow_epic`, CPU `randomepic`) | `3152` | [epic](https://veinpool.fr/en/coin/epic) |
 | Qubitcoin (QTC) | Qhash | GPU | `3210` | `3212` | [qubit](https://veinpool.fr/en/coin/qubit) |
+| BitcoinZ (BTCZ) | Equihash 144,5 | GPU | `4270` · `4271` (big rigs) | `4272` · `4273` | [btcz](https://veinpool.fr/en/coin/btcz) |
 | LitecoinZ (LTZ) | Equihash 144,5 | GPU | `4260` · `4261` (big rigs) | `4262` · `4263` | [ltz](https://veinpool.fr/en/coin/ltz) |
 | Ycash (YEC) | Equihash 192,7 | GPU | `3230` | `3232` | [yec](https://veinpool.fr/en/coin/yec) |
 | Tari (XTM) | RandomXT | CPU | `3070` | `3072` | [xtm](https://veinpool.fr/en/coin/xtm) |
@@ -200,6 +201,10 @@ SRBMiner-MULTI --algorithm randomscash --disable-gpu --pool veinpool.fr:3520 --w
 
 # Yerbas (Ghostrider)
 SRBMiner-MULTI --algorithm ghostrider --disable-gpu --pool veinpool.fr:3390 --wallet YOUR_YERB_ADDRESS.rig1
+
+# BitcoinZ (Equihash 144,5, personalization "BitcoinZ")
+miniZ --par=144,5 --pers=BitcoinZ --url YOUR_BTCZ_ADDRESS.rig1@veinpool.fr:4270
+lolMiner --algo EQUI144_5 --pers BitcoinZ --pool veinpool.fr:4270 --user YOUR_BTCZ_ADDRESS.rig1
 
 # LitecoinZ (Equihash 144,5, personalization "ZcashPoW")
 miniZ --par=144,5 --pers=ZcashPoW --url YOUR_LTZ_ADDRESS.rig1@veinpool.fr:4260
