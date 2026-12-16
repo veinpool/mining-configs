@@ -1,6 +1,6 @@
 # VEIN Pool — mining configs
 
-Ready-to-use stratum settings for all **54 coins** on **[VEIN Pool](https://veinpool.fr/en)** (EU, France): GPU, CPU and ASIC.
+Ready-to-use stratum settings for all **56 coins** on **[VEIN Pool](https://veinpool.fr/en)** (EU, France): GPU, CPU and ASIC.
 Your wallet address is your login — no account, no KYC. Add `.rigname` after the address to name each machine.
 
 🇬🇧 [veinpool.fr/en](https://veinpool.fr/en) · 🇫🇷 [veinpool.fr](https://veinpool.fr)
@@ -115,6 +115,8 @@ High-difficulty ports for big farms and rented hashrate (NiceHash, MiningRigRent
 | **RCPU (RCPU)** 🆕 | RandomX (RCPU) | CPU | `3940` · `3941` (servers) | `3942` | [rcpu](https://veinpool.fr/en/coin/rcpu) |
 | **Aurora Borealis (ABRS)** 🆕 | KawPow | GPU | `3360` · `3361` (farms) | `3362` | [abrs](https://veinpool.fr/en/coin/abrs) |
 | **Qwertycoin (QWC)** 🆕 | RandomX | CPU | `3370` · `3371` (servers) | `3372` | [qwc](https://veinpool.fr/en/coin/qwc) |
+| **SealNet (SLNT)** 🆕 | KawPow | GPU | `4310` · `4311` (farms) | `4312` | [slnt](https://veinpool.fr/en/coin/slnt) |
+| **TecnoCoin (TEC)** 🆕 | RandomX | CPU | `4320` · `4321` (servers) | `4322` | [tec](https://veinpool.fr/en/coin/tec) |
 
 ## Examples
 
