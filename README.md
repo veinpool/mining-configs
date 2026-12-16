@@ -1,6 +1,6 @@
 # VEIN Pool — mining configs
 
-Ready-to-use stratum settings for all **56 coins** on **[VEIN Pool](https://veinpool.fr/en)** (EU, France): GPU, CPU and ASIC.
+Ready-to-use stratum settings for all **67 coins** on **[VEIN Pool](https://veinpool.fr/en)** (EU, France): GPU, CPU and ASIC.
 Your wallet address is your login — no account, no KYC. Add `.rigname` after the address to name each machine.
 
 🇬🇧 [veinpool.fr/en](https://veinpool.fr/en) · 🇫🇷 [veinpool.fr](https://veinpool.fr)
@@ -37,11 +37,9 @@ Your wallet address is your login — no account, no KYC. Add `.rigname` after t
 | **Ryo (RYO)** 🆕 | CryptoNight-GPU | GPU (+ CPU) | `3920` | `3922` | [ryo](https://veinpool.fr/en/coin/ryo) |
 | **Tari C29 (XTM)** | Cuckaroo29 | GPU | `3650` | `3652` | [xtmc](https://veinpool.fr/en/coin/xtmc) |
 | Xelis (XEL) | XelisHash v3 | CPU | `3120` | `3122` | [xel](https://veinpool.fr/en/coin/xel) |
-| Feelcoin (FEEL) | RandomX | CPU | `3290` | `3292` | [feel](https://veinpool.fr/en/coin/feel) |
 | WAM Coin (WAM) | RandomX | CPU | `3310` (CPU) · `3311` (servers) | — | [wam](https://veinpool.fr/en/coin/wam) |
 | Zycord (ZCD) | RandomX v2 | CPU | — | `3300` (direct, 1 % fee) | [zcd](https://veinpool.fr/en/coin/zcd) |
 | Lajkto Coin (LKCT) | RandomX | CPU | — | `3702` (direct, 1 % fee) | [lkct](https://veinpool.fr/en/coin/lkct) |
-| Beam (BEAM) | BeamHash III | GPU | `3360` | `3362` | [beam](https://veinpool.fr/en/coin/beam) |
 | Grin (GRIN) | Cuckatoo32 | GPU | `3380` | `3382` | [grin](https://veinpool.fr/en/coin/grin) |
 | Warthog (WART) | Janushash | GPU + CPU | — | `3340` (direct, 1 % fee) | [wart](https://veinpool.fr/en/coin/wart) |
 | LuckyPepe (LPEPE) | YescryptR32 | CPU | `3400` | `3402` | [lpepe](https://veinpool.fr/en/coin/lpepe) |
@@ -100,7 +98,6 @@ High-difficulty ports for big farms and rented hashrate (NiceHash, MiningRigRent
 | Qubitcoin (QTC) | `3211` PPLNS farms | [qubit](https://veinpool.fr/en/coin/qubit) |
 | Ryo (RYO) | `3921` PPLNS farms | [ryo](https://veinpool.fr/en/coin/ryo) |
 | Ycash (YEC) | `3231` PPLNS farms | [yec](https://veinpool.fr/en/coin/yec) |
-| Feelcoin (FEEL) | `3291` PPLNS farms | [feel](https://veinpool.fr/en/coin/feel) |
 | Kerrigan (KRGN) | `3281` PPLNS farms | [krgneq](https://veinpool.fr/en/coin/krgneq) |
 | Yerbas (YERB) | `3393` Squad | [yerb](https://veinpool.fr/en/coin/yerb) |
 | LuckyPepe (LPEPE) | `3401` PPLNS farms | [lpepe](https://veinpool.fr/en/coin/lpepe) |
@@ -117,6 +114,8 @@ High-difficulty ports for big farms and rented hashrate (NiceHash, MiningRigRent
 | **Qwertycoin (QWC)** 🆕 | RandomX | CPU | `3370` · `3371` (servers) | `3372` | [qwc](https://veinpool.fr/en/coin/qwc) |
 | **SealNet (SLNT)** 🆕 | KawPow | GPU | `4310` · `4311` (farms) | `4312` | [slnt](https://veinpool.fr/en/coin/slnt) |
 | **TecnoCoin (TEC)** 🆕 | RandomX | CPU | `4320` · `4321` (servers) | `4322` | [tec](https://veinpool.fr/en/coin/tec) |
+| **CAMO (CAMO)** | RandomX | CPU | `3990` · `3991` (servers) | `3992` | [camo](https://veinpool.fr/en/coin/camo) |
+| **Soqucoin (SOQ)** | Scrypt | ASIC | — | `3490` (direct) | [soq](https://veinpool.fr/en/coin/soq) |
 
 ## Examples
 
@@ -248,10 +247,6 @@ rigel -a karlsenhashv2 -o stratum+tcp://veinpool.fr:3470 -u YOUR_KLS_ADDRESS -w 
 
 # Nexa (NexaPow)
 lolMiner --algo NEXA --pool veinpool.fr:3460 --user YOUR_NEXA_ADDRESS.rig1
-
-# Beam (BeamHash III)
-lolMiner --algo BEAM-III --pool veinpool.fr:3360 --user YOUR_BEAM_ADDRESS.rig1
-miner --algo beamhashIII --server veinpool.fr:3360 --user YOUR_BEAM_ADDRESS.rig1   # GMiner
 ```
 
 ## HiveOS
@@ -266,14 +261,11 @@ split statement with its SHA-256 for every block. Create or join a squad: https:
 | Coin | Squad port | TLS | Worker name |
 |---|---|---|---|
 | Satoxcoin (KawPow) | `3143` | `13143` | `CODE-rig`, e.g. `YOUR_ADDRESS.7KQ2-rig1` |
-| Feelcoin (RandomX) | `3293` | `13293` | `CODE-rig` |
 | Phicoin (PhiHash) | `3573` | `13573` | `CODE-rig` |
 
 ```
 # Satoxcoin, squad VEIN-7KQ2
 t-rex -a kawpow -o stratum+tcp://veinpool.fr:3143 -u YOUR_SATOX_ADDRESS.7KQ2-rig1 -p x
-# Feelcoin
-xmrig -a rx/0 -o veinpool.fr:3293 -u YOUR_FEEL_ADDRESS.7KQ2-rig1 -p x -k
 ```
 Without a valid code the rig simply mines SOLO (it never loses a block).
 
